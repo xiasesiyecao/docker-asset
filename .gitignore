@@ -1,0 +1,15 @@
+.codex
+.m2
+
+frontend/.git.bak/
+frontend/node_modules/
+frontend/dist/
+
+backend/.git.bak/
+backend/.venv/
+backend/target/
+backend/data/*.db
+backend/data/*.mv.db
+backend/data/*.trace.db
+
+*.log

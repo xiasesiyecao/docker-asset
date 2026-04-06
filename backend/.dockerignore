@@ -1,0 +1,10 @@
+.git
+.mvn
+target
+__pycache__
+*.pyc
+.venv
+data
+src
+pom.xml
+README.md
